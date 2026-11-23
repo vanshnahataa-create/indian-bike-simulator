@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Indian Bike Simulator</title>
+<link rel="stylesheet" href="/style.css"></head><body>
+<div id="vg"></div><div id="fl"></div>
+<div id="hud">
+ <div id="tm">LAP <span id="lap">1</span> · CRASHES <span id="cr">0</span> · KO <span id="ko">0</span><br>STUNTS <span id="sc">0</span><br>TIME <span id="t">0:00.0</span><br>BEST <span id="best">--</span><div id="lb" style="margin-top:4px;opacity:.8"></div><div id="lb2" style="opacity:.8"></div></div>
+ <div id="msg">CRASH!</div>
+ <div id="stars"></div><div id="nitrow"><div id="nf"></div></div><canvas id="mm" width="120" height="120"></canvas><div id="top"><button id="wb">Sunset</button><button id="cb">Camera</button><button id="rs">Reset</button></div>
+ <div id="spd"><b id="kmh">0</b><small>KM/H</small><span id="gear">N</span><div id="rb"><div id="rf"></div></div></div>
+ <div class="b" id="bl">◀</div><div class="b" id="br">▶</div><div class="b" id="brk">BRAKE</div><div class="b" id="gas">GAS</div><div class="b" id="hn">HORN</div><div class="b" id="ob">GET OFF</div><div class="b" id="pn">PUNCH</div><div class="b" id="jp">JUMP</div><div class="b" id="nt">NITRO</div><div class="b" id="ph">📱</div>
+</div>
+<div id="phone"><div id="pw"><div id="pscr"><span id="pnum"></span></div><div id="pmsg">Dial a code, then press CALL</div><div id="pad"></div><button id="pcall">📞 CALL</button><button id="pclose">Close</button>
+<div id="hints">9000 Splendor · 9999 Royal Enfield Bullet · 3000 Ninja H2R · 9090 Mahindra Thar · 8370 Auto rickshaw · 100 Police SUV · 4040 Army tank · 8000 Helicopter · 000 Garage (paint + neon) · 7112 Moon gravity · 1112 Slow motion · 1215 Super jump · 9 Night mode · 1120 Skyfall</div></div></div>
+<div id="garage"><b>GARAGE</b><label>Paint <input id="gcol" type="color" value="#c4122f"></label><label>Neon colour <input id="gneon" type="color" value="#00e5ff"></label><label><input id="gon" type="checkbox"> Underglow on</label><button id="gclose">Done</button></div>
+<div id="ov"><h1>INDIAN BIKE SIMULATOR</h1><div class="flag"></div>
+ <p id="st">Connecting to server…</p><div class="sp" id="sp"></div>
+ <p id="help" style="display:none">Dodge trucks, buses, autos and cars on a busy highway at sunset. Lean into corners, overtake carefully and keep your lap clean.<br><br><b>Keys:</b> W/↑ gas · S/↓ brake · A D/←→ steer · H horn · C camera · T weather · F enter/exit vehicle · E or click punch · Space brake/jump · Shift nitro · phone icon for cheat codes · R reset<br>Touch: on-screen buttons.</p>
+ <button id="go">START RIDE</button></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="/socket.io/socket.io.js"></script>
+<script src="/game.js"></script>
+</body></html>
