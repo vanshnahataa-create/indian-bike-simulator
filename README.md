@@ -11,8 +11,14 @@ Run locally: `npm install && npm start`, then open http://localhost:3000
 ## Deploy on Render
 Build command `npm install` - Start command `npm start` - Health check path `/health`
 
+## Game modes (Fast Drive style)
+- 12 events with glowing markers on the road and runway: street races vs rivals, time trials, drift zones, near-miss runs, cone slalom, speed trap, mega jumps.
+- Earn stars and coins; stars unlock harder events and cars. Progress is saved in the browser (localStorage).
+- Garage (button or G): buy Racer Coupe / Muscle V8 / Rally Hatch / Hyper GT, and upgrade engine, tyres and nitro.
+- Cars drift: hold SPACE (DRIFT button on touch) while steering.
+
 ## Controls
-Joystick (touch) or A/D steer - GAS/BRAKE buttons or W/S - Space brake (jump on foot, climb in helicopter) - Shift nitro (descend in helicopter)
+Joystick (touch) or A/D steer - GAS/BRAKE buttons or W/S - Space handbrake/drift in cars (brake on bikes, jump on foot, climb in helicopter) - Shift nitro (descend in helicopter)
 F get off/on - E or left click punch - H horn (siren in police SUV) - C camera - T weather - R reset - P phone - Quality button (Ultra/High/Medium/Low; slow phones are lowered automatically)
 
 ## Phone cheat codes

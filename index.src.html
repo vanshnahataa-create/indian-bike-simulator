@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Indian Bike Simulator</title>
+<link rel="stylesheet" href="/style.css"></head><body>
+<div id="vg"></div><div id="fl"></div>
+<div id="sl"></div>
+<div id="rot">📱 Turn your phone sideways (landscape) for the best view <button id="rotx">OK</button></div>
+<div id="hud">
+ <div id="tm">LAP <span id="lap">1</span> · CRASHES <span id="cr">0</span> · KO <span id="ko">0</span><br>STUNTS <span id="sc">0</span><br>COINS <span id="cn">0</span> · ★ <span id="tsr">0</span><br>TIME <span id="t">0:00.0</span><br>BEST <span id="best">--</span><div id="lb" style="margin-top:4px;opacity:.8"></div><div id="lb2" style="opacity:.8"></div></div>
+ <div id="msg">CRASH!</div>
+ <div id="evb"></div><div id="drift"></div><div id="evres"></div><div id="stars"></div><div id="hpw"><div id="hpf"></div></div><div id="nitrow"><div id="nf"></div></div><canvas id="mm" width="120" height="120"></canvas><div id="top"><button id="gb">Garage</button><button id="eb">Controls: Pro</button><button id="tb">Tilt: off</button><button id="qb">Quality</button><button id="wb">Sunset</button><button id="cb">Camera</button><button id="rs">Reset</button></div>
+ <div id="spd"><b id="kmh">0</b><small>KM/H</small><span id="gear">N</span><div id="rb"><div id="rf"></div></div></div>
+ <div id="joy"><div id="knob"></div></div><div class="b" id="brk">BRAKE</div><div class="b" id="gas">GAS</div><div class="b" id="hn">HORN</div><div class="b" id="ob">GET OFF</div><div class="b" id="pn">PUNCH</div><div class="b" id="jp">JUMP</div><div class="b" id="nt">NITRO</div><div class="b" id="ph">📱</div>
+</div>
+<div id="phone"><div id="pw"><div id="pscr"><span id="pnum"></span></div><div id="pmsg">Dial a code, then press CALL</div><div id="pdesc"></div><div id="pad"></div><button id="pcall">📞 CALL</button><button id="pclose">Close</button>
+<div id="hints"></div></div></div>
+<div id="shop"><div id="shoph"><b>GARAGE</b><button id="shopx">✕</button></div><div id="shopt"></div><div id="shopl"></div><div style="font-size:11px;opacity:.7;margin-top:8px">Win events (glowing markers on the road) to earn stars and coins. Drift, near-miss traffic and jump for coins too.</div></div>
+<div id="garage"><b>GARAGE</b><label>Paint <input id="gcol" type="color" value="#c4122f"></label><label>Neon colour <input id="gneon" type="color" value="#00e5ff"></label><label><input id="gon" type="checkbox"> Underglow on</label><button id="gclose">Done</button></div>
+<div id="ov"><h1>INDIAN BIKE SIMULATOR</h1><div class="flag"></div>
+ <p id="st">Connecting to server…</p><div class="sp" id="sp"></div>
+ <p id="help" style="display:none">Dodge trucks, buses, autos and cars on a busy highway at sunset. Lean into corners, overtake carefully and keep your lap clean.<br><br><b>Keys:</b> W/↑ gas · S/↓ brake · A D/←→ steer · H horn · C camera · T weather · F enter/exit vehicle · E or click punch · Space brake/jump · Shift nitro · phone icon for cheat codes · R reset<br>Best played with the phone turned sideways. Touch: joystick + buttons, or turn on Tilt to steer by tilting.</p>
+ <input id="pname" maxlength="14" placeholder="Your name (shown to other players)" style="margin:8px 0;padding:10px 14px;border-radius:20px;border:0;font-size:14px;text-align:center;width:240px"><br><button id="go">START RIDE</button><button id="reload" onclick="location.reload()" style="display:none;margin-top:12px;background:#ef4444;color:#fff;border:0;border-radius:30px;padding:12px 36px;font-size:16px;font-weight:700">RELOAD</button><p id="ver" style="font-size:11px;opacity:.45;margin-top:14px">v4 · single-file build</p></div>
+<script>setTimeout(function(){if(!window.__boot){var e=document.getElementById('st'),r=document.getElementById('reload'),p=document.getElementById('sp');if(e)e.textContent='The game did not finish loading. Please reload the page.';if(p)p.style.display='none';if(r)r.style.display='inline-block'}},10000);window.addEventListener('error',function(ev){var e=document.getElementById('st'),r=document.getElementById('reload');if(e)e.textContent='Error: '+(ev.message||'unknown')+' - tap Reload';if(r)r.style.display='inline-block'});</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="/socket.io/socket.io.js"></script>
+<script src="/game.js"></script>
+</body></html>
