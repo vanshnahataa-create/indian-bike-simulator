@@ -17,6 +17,19 @@ Build command `npm install` - Start command `npm start` - Health check path `/he
 - Garage (button or G): buy Racer Coupe / Muscle V8 / Rally Hatch / Hyper GT, and upgrade engine, tyres and nitro.
 - Cars drift: hold SPACE (DRIFT button on touch) while steering.
 
+## World
+Coast ring road + airfield with mega-ramps, plus three districts reached by link roads (tap the mini-map to switch views):
+Summit Pass (real mountain terrain, hairpin road, slopes/gravity), Downtown (64 solid towers, street grid), Harbour (containers, cranes, quay, sea).
+Performance: Quality button cycles Ultra/High/Medium/Low and shows FPS; slow devices are lowered automatically. Default: High (desktop) / Medium (phone).
+
+## Radio (original Indian-style music, synthesised in the browser - no audio files)
+M or the ♪ button cycles: Desi Beats FM, Raga Classical, Punjabi Dhol, Bollywood Lo-fi, and the TRENDING stations
+(Desi Phonk, Punjabi Trap, Bollywood EDM Remix, Garba Dandiya), then Off. [ and ] change the volume.
+
+## Law & order
+KO a person or take a car -> wanted stars. Police cars leave the nearest POLICE STATION (ring road / downtown / harbour) after a delay and chase you around buildings.
+Hitting a person stops your vehicle and throws them to the ground. On foot, press F next to ANY vehicle to get in (the driver is thrown out).
+
 ## Controls
 Joystick (touch) or A/D steer - GAS/BRAKE buttons or W/S - Space handbrake/drift in cars (brake on bikes, jump on foot, climb in helicopter) - Shift nitro (descend in helicopter)
 F get off/on - E or left click punch - H horn (siren in police SUV) - C camera - T weather - R reset - P phone - Quality button (Ultra/High/Medium/Low; slow phones are lowered automatically)
